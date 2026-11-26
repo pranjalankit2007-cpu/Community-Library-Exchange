@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Library Exchange</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>📚 Community Library Exchange</h2>
+
+       <nav>
+    <a href="#my-books">My Books</a>
+    <a href="#home">Home</a>
+    <a href="#books">Books</a>
+    <a href="#add-book">Add Book</a>
+    <a href="#requests">My Requests</a>
+
+    <span id="user-name"></span>
+
+    <button onclick="logout()">Logout</button>
+</nav>
+
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Share Books, Spread Knowledge!</h1>
+
+        <p>
+            Find books, share your old books and
+            connect with readers in your community.
+        </p>
+
+        <a href="#books" class="btn">Explore Books</a>
+    </section>
+
+    <section id="books">
+        <h2>Available Books</h2>
+    <input
+    type="text"
+    id="search"
+    placeholder="Search books..."
+    onkeyup="searchBooks()"
+    
+>
+        >
+<section id="my-books">
+    <h2>My Books</h2>
+
+    <p>Manage the books you have added.</p>
+
+    <div id="my-book-list" class="book-container">
+    </div>
+</section>
+
+        <div id="book-list" class="book-container">
+        </div>
+    </section>
+
+    <section id="add-book">
+        <h2>Add Your Book</h2>
+
+        <input type="text" id="book-title"
+        placeholder="Book Title">
+
+        <input type="text" id="book-author"
+        placeholder="Author Name">
+
+        <button onclick="addBook()">Add Book</button>
+    </section>
+
+    <section id="requests">
+        <h2>My Requests</h2>
+        <div id="request-list"></div>
+    </section>
+
+    <footer>
+        <p>© 2026 Community Library Exchange</p>
+        <p>Read More. Share More. Learn More.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

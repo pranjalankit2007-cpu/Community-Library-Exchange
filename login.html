@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Community Library</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <h1>📚 Community Library</h1>
+
+        <h2>Welcome Back!</h2>
+
+        <form onsubmit="login(event)">
+
+            <input type="email" id="email"
+                placeholder="Enter Email" required>
+
+            <input type="password" id="password"
+                placeholder="Enter Password" required>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p>Don't have an account?</p>
+
+        <a href="register.html">Create Account</a>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>
